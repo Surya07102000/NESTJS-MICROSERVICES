@@ -1,0 +1,41 @@
+{
+    "info": {
+      "name": "NestJS Microservices POC",
+      "_postman_id": "f1c8b2c0-1234-5678-90ab-cdef12345678",
+      "description": "Test collection for Gateway, User Service, and Order Service",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Get All Users",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:3000/users",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "3000",
+            "path": ["users"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Get All Orders",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:3000/orders",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "3000",
+            "path": ["orders"]
+          }
+        },
+        "response": []
+      }
+    ]
+  }
+  
